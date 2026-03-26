@@ -1,0 +1,21 @@
+*** Begin Patch
+*** Update File: App.js
+@@
+-import Loader from "./components/Loader/Loader";
+-import Navbar from "./components/Navbar/Navbar";
++import Loader from "./components/Loader/Loader";
++import Navbar from "./components/Navbar/Navbar";
+@@
+-function App() {
+-  const [loading, setLoading] = useState(true);
++function App() {
++  const [loading, setLoading] = useState(true);
++  const [theme, setTheme] = useState(() => {
++    if (typeof window === "undefined") return "dark";
++    const saved = window.localStorage.getItem("portfolio-theme");
++    if (saved === "light" || saved === "dark") return saved;
++    return window.matchMedia("(prefers-color-scheme: dark)").matches
++      ? "dark"
++      : "light";
++  });
+*** End Patch

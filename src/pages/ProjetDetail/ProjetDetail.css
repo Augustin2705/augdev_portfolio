@@ -1,0 +1,99 @@
+.project-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1a1a1a, #000);
+}
+
+/* BACK LINK */
+.back-link {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.back-link:hover {
+  color: #fff;
+}
+
+/* TITLE */
+.project-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.project-description {
+  color: #b5b5b5;
+  margin-top: 20px;
+  max-width: 550px;
+}
+
+/* STATS */
+.stat-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 18px 28px;
+  border-radius: 14px;
+  text-align: center;
+  min-width: 120px;
+  backdrop-filter: blur(10px);
+}
+
+.stat-box strong {
+  display: block;
+  font-size: 1.5rem;
+}
+
+.stat-box span {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* TECHNOLOGIES */
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-badge {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+/* MOCKUP */
+.mockup-box {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.mockup-placeholder {
+  background: linear-gradient(135deg, #222, #111);
+  height: 280px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+  font-size: 1rem;
+}
+
+/* FEATURES */
+.features-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.features-box li {
+  margin-bottom: 12px;
+  color: #ccc;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .project-title {
+    font-size: 2.2rem;
+  }
+}
